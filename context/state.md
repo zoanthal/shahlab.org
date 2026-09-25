@@ -1,5 +1,13 @@
 # shahlab.org - Project State
 
+## Last Updated: 2026-09-25
+
+### 2026-09-25 Publications update
+- Smooth embeddings paper (O'Reilly-Shah & Selvitella) converted from arXiv preprint to published: Journal of Computational Neuroscience 2026;54(3):423-458, doi 10.1007/s10827-026-00951-8, PMID 42599379 (verified via Crossref). Updated in publications.yaml (journal/volume/pages/doi/pmid, dropped type: preprint, kept philpapers ORESEI link which renders "Preprint") and in consciousness-science.md (Mathematical Foundations section + reference list).
+- Added new 2026 paper: Jones IA, Li R, Wier J, O'Reilly-Shah V, Heckmann N, ten Berg M, Dieleman S. Preoperative inflammatory biomarkers identify dexamethasone responders in cardiac surgery: a post hoc analysis of the DECS trial. Anesth Analg 2026, doi 10.1213/ane.0000000000008357, PMID 42785343 (verified via Crossref). Tagged "Clinical Anesthesia".
+- Mudumbai LLM paper (PMID 42133097) and Caveats (PMID 42311779) from the same pasted list were already present; no changes.
+- Hugo build clean; both new cards verified in rendered public/publications/index.html.
+
 ## Last Updated: 2026-07-02
 
 ### 2026-07-02 Publications topic filters

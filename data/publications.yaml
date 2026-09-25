@@ -18,6 +18,14 @@
   pmid: "42231507"
   doi: "10.1186/s44158-026-00423-6"
 
+- title: "Preoperative Inflammatory Biomarkers Identify Dexamethasone Responders in Cardiac Surgery: A Post Hoc Analysis of the DECS Trial"
+  authors: "Jones IA, Li R, Wier J, O'Reilly-Shah V, Heckmann N, ten Berg M, Dieleman S"
+  journal: "Anesthesia & Analgesia"
+  year: 2026
+  tags: ["Clinical Anesthesia"]
+  pmid: "42785343"
+  doi: "10.1213/ane.0000000000008357"
+
 - title: "Large Language Models for Semantic Interoperability in Value-Based Perioperative Care"
   authors: "Mudumbai SC, O'Reilly-Shah VN, Han L, Rothman BS"
   journal: "Journal of Medical Systems"
@@ -52,11 +60,13 @@
 
 - title: "Embedding of Low-Dimensional Sensory Dynamics in Recurrent Networks: Implications for the Geometry of Neural Representation"
   authors: "O'Reilly-Shah VN, Selvitella AM"
-  journal: "arXiv [q-Bio.NC]"
+  journal: "Journal of Computational Neuroscience"
   year: 2026
   tags: ["Consciousness Science"]
-  doi: "10.48550/arXiv.2601.19019"
-  type: preprint
+  volume: "54(3)"
+  pages: "423-458"
+  doi: "10.1007/s10827-026-00951-8"
+  pmid: "42599379"
   philpapers: "https://philpapers.org/rec/ORESEI"
 
 - title: "Neural Manifolds as Crystallized Embeddings: A Synthesis of the Free Energy Principle, Generalized Synchronization, and Hebbian Plasticity"
