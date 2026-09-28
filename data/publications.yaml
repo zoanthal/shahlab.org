@@ -125,7 +125,7 @@
 - title: "Identifying variation in intraoperative management of brain-dead organ donors"
   authors: "Lele AV, Vail EA, O'Reilly-Shah VN, DeGraw X, Domino KB, Walters AM, et al."
   journal: "Anesthesia & Analgesia"
-  year: 2024
+  year: 2025
   tags: ["MPOG"]
   pmid: "39167559"
 
@@ -329,7 +329,7 @@
   journal: "Clinical Infectious Diseases"
   year: 2021
   tags: ["Global & Public Health"]
-  pmid: "32506118"
+  pmid: "33501950"
 
 - title: "A continuously benchmarked and crowdsourced challenge for rapid development and evaluation of models to predict COVID-19 diagnosis and hospitalization"
   authors: "Yan Y, Schaffter T, Bergquist T, et al., DREAM Challenge Consortium"
@@ -496,7 +496,7 @@
   journal: "BMJ"
   year: 2018
   tags: ["AI & Informatics"]
-  pmid: "30541905"
+  doi: "10.1136/bmj.k5033"
 
 - title: "Crowdsourcing adverse events associated with sugammadex and neostigmine use"
   authors: "Jabaley CS, et al., O'Reilly-Shah VN"
