@@ -21,7 +21,7 @@ With Alessandro Selvitella at Purdue Fort Wayne, I work on the formal underpinni
 
 ### The Unfolding Argument
 
-With Selvitella and Aaron Schurger (Chapman University; INSERM-CEA, Paris), I address the unfolding argument against computational theories of consciousness. Doerig et al. (2019) claimed that any feedforward network can replicate the input-output mapping of a recurrent network, and therefore computational structure cannot distinguish conscious from non-conscious systems. We show this argument fails when plasticity and temporal dynamics are taken into account. Recurrent networks with plasticity generate state space structures that feedforward unfoldings cannot reproduce. The unfolding argument assumes away exactly the features that matter. ([Open Access](https://philarchive.org/rec/OREACR))
+With Selvitella and Aaron Schurger (Chapman University; INSERM-CEA, Paris), I address the unfolding argument against computational theories of consciousness. Doerig et al. (2019) claimed that any feedforward network can replicate the input-output mapping of a recurrent network, and therefore computational structure cannot distinguish conscious from non-conscious systems. We show this argument fails when plasticity and temporal dynamics are taken into account. Recurrent networks with plasticity generate state space structures that feedforward unfoldings cannot reproduce. The unfolding argument assumes away exactly the features that matter. ([Open Access](https://philarchive.org/rec/OREACR)) We extended this reply in a comment on Zheng et al. in *Physics of Life Reviews* (2026). ([DOI](https://doi.org/10.1016/j.plrev.2026.11.009))
 
 ### Chinese Rooms
 
@@ -35,8 +35,9 @@ I analyze Searle's Chinese Room argument through the lens of SST and dynamical s
 - O'Reilly-Shah VN, Selvitella AM. Embedding of low-dimensional sensory dynamics in recurrent networks: Implications for the geometry of neural representation. *Journal of Computational Neuroscience*, 54(3):423-458, 2026. [DOI](https://doi.org/10.1007/s10827-026-00951-8) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/42599379/) | [Preprint](https://philpapers.org/rec/ORESEI)
 - O'Reilly-Shah VN. Neural manifolds as crystallized embeddings: A synthesis of the free energy principle, generalized synchronization, and Hebbian plasticity. 2026. [arXiv](https://arxiv.org/abs/2605.04200) | [Preprint](https://philpapers.org/rec/ORENMA)
 - O'Reilly-Shah VN, Selvitella AM, Schurger A. A caveat regarding the unfolding argument: implications of plasticity. *Neuroscience of Consciousness*, 2026(1):niag027, 2026. [DOI](https://doi.org/10.1093/nc/niag027) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/42311779/) | [Preprint](https://philarchive.org/rec/OREACR)
+- O'Reilly-Shah VN, Selvitella AM, Schurger A. Plasticity completes the reply to the unfolding argument: Comment on "Loops all the way up: Recurrency as an implementation-first primitive for consciousness" by Zheng et al. *Physics of Life Reviews*, 60:64-66, 2026. [DOI](https://doi.org/10.1016/j.plrev.2026.11.009)
 - O'Reilly-Shah VN. Temporal structure contains geometric structure: From Takens' theorem to structuralist quality spaces. 2026. [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6491118) | [Preprint](https://philpapers.org/rec/ORETSC-3)
 - O'Reilly-Shah VN. From Chinese Rooms to language models: Plasticity, process, and the limits of internalization. 2026. [Preprint](https://philarchive.org/rec/OREFCR)
-- O'Reilly-Shah VN, Krippner S. The chaos-state space dream model: Integrating phenomenology and neurodynamics in dream consciousness. 2025.
+- O'Reilly-Shah VN, Krippner S. The chaos-state space dream model: Integrating phenomenology and neurodynamics in dream consciousness. *Dreaming*, 2026. [DOI](https://doi.org/10.1037/drm0000351)
 
 [Full publication list](/publications/)

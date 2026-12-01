@@ -1,6 +1,17 @@
 # shahlab.org - Project State
 
-## Last Updated: 2026-09-28
+## Last Updated: 2026-12-01
+
+### 2026-12-01 Four new publications added
+- Added to publications.yaml (all verified via Crossref + PubMed esearch/esummary on 2026-12-01):
+  - Yao PY, Fontenot MR, Quinlan CA, O'Reilly-Shah VN. Pulse pressure variation / pediatric craniosynostosis repair. PLOS One 2026;21:e0360509, doi 10.1371/journal.pone.0360509, PMID 42873776. Tag: Pediatric Anesthesia.
+  - O'Reilly-Shah VN et al. (MPOG Collaborators). PONV prophylaxis practice patterns in pediatrics. PLOS One 2026;21:e0356396, doi 10.1371/journal.pone.0356396, PMID 43112272. Tags: MPOG, Pediatric Anesthesia.
+  - O'Reilly-Shah VN, Selvitella AM, Schurger A. Plasticity completes the reply to the unfolding argument (comment on Zheng et al.). Phys Life Rev 2026;60:64-66, doi 10.1016/j.plrev.2026.11.009. No PMID yet. Note: Crossref print-issue date is 2027; listed as 2026 per online date / Vikas's citation. Tag: Consciousness Science.
+  - O'Reilly-Shah VN, Krippner S. The chaos-state space dream model. Dreaming 2026, doi 10.1037/drm0000351. No PMID yet (APA journal). Tag: Consciousness Science.
+- consciousness-science.md: CSSDM list entry updated from "2025" to Dreaming 2026 + DOI; Phys Life Rev comment added to list and one sentence added to the Unfolding Argument section.
+- Hugo build clean; all four cards verified in rendered public/publications/index.html.
+
+## Previous: 2026-09-28
 
 ### 2026-09-28 NIH biosketch products + My Bibliography cleanup (no site changes)
 - Chatterjee SCA biosketch (SciENcv "Chatterjee COPY"): recommended products. Closely related: Perry 2024 Circulation (PMID 38860364), Chung 2024 JAMA Surg (38837145), Chung 2023 BMC Anesthesiol (37667258), Chakraborty 2025 Surg Infect (40160123), Mudumbai 2026 J Med Syst (42133097; replaced JCNS embeddings at Vikas's request). Other significant: BJA 2020 ethics (32838979), Lele 2025 A&A organ donors (39167559), Bull WHO 2020 (33177757), Survalytics 2016 (27261155), Shah 2006 PNAS (16505387). Suggested a fifth Contribution block framed as nonlinear dynamics (draft supplied in chat), citing JCNS 2026 (42599379) if swapped into the ten products.
