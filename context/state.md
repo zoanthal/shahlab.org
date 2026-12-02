@@ -6,7 +6,7 @@
 - Added to publications.yaml (all verified via Crossref + PubMed esearch/esummary on 2026-12-01):
   - Yao PY, Fontenot MR, Quinlan CA, O'Reilly-Shah VN. Pulse pressure variation / pediatric craniosynostosis repair. PLOS One 2026;21:e0360509, doi 10.1371/journal.pone.0360509, PMID 42873776. Tag: Pediatric Anesthesia.
   - O'Reilly-Shah VN et al. (MPOG Collaborators). PONV prophylaxis practice patterns in pediatrics. PLOS One 2026;21:e0356396, doi 10.1371/journal.pone.0356396, PMID 43112272. Tags: MPOG, Pediatric Anesthesia.
-  - O'Reilly-Shah VN, Selvitella AM, Schurger A. Plasticity completes the reply to the unfolding argument (comment on Zheng et al.). Phys Life Rev 2026;60:64-66, doi 10.1016/j.plrev.2026.11.009. No PMID yet. Note: Crossref print-issue date is 2027; listed as 2026 per online date / Vikas's citation. Tag: Consciousness Science.
+  - O'Reilly-Shah VN, Selvitella AM, Schurger A. Plasticity completes the reply to the unfolding argument (comment on Zheng et al.). Phys Life Rev 2026;60:64-66, doi 10.1016/j.plrev.2026.11.009, PMID 43118663 (added 2026-12-02 once indexed; verified via esummary). Note: Crossref print-issue date is 2027; listed as 2026 per online date / Vikas's citation. Tag: Consciousness Science.
   - O'Reilly-Shah VN, Krippner S. The chaos-state space dream model. Dreaming 2026, doi 10.1037/drm0000351. No PMID yet (APA journal). Tag: Consciousness Science.
 - consciousness-science.md: CSSDM list entry updated from "2025" to Dreaming 2026 + DOI; Phys Life Rev comment added to list and one sentence added to the Unfolding Argument section.
 - Hugo build clean; all four cards verified in rendered public/publications/index.html.
