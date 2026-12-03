@@ -1,6 +1,13 @@
 # shahlab.org - Project State
 
-## Last Updated: 2026-12-01
+## Last Updated: 2026-12-03
+
+### 2026-12-03 News + Writing pages brought current
+- Writing page (content/writing/_index.md): added 10 Substack posts (Apr 26 - Nov 20, 2026), newest first, pulled from the live archive/RSS; one-line descriptions verified by fetching each post. List now runs Claudication (Nov 20) back to Too Alive to Be a Basilisk (Mar 4).
+- News page (content/news/_index.md): 2026 section rebuilt in reverse-chronological order. Added: Phys Life Rev comment (DOI + PMID 43118663), CSSDM in Dreaming (DOI), two pediatric PLOS One papers (PMIDs 43112272, 42873776), MoC7 Copenhagen talk (structuralism, per his Substack posts), Caveats published in Neurosci Consciousness. Stale "Embedding paper" item rewritten as published in JCNS with DOI/PubMed links. Landscape of Consciousness + NDPLS items kept.
+- MoC7 detail sourced from Substack structuralism posts (talk given mid-Oct 2026, recorded, AMCS conference).
+
+### 2026-12-01
 
 ### 2026-12-01 Four new publications added
 - Added to publications.yaml (all verified via Crossref + PubMed esearch/esummary on 2026-12-01):

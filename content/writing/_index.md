@@ -13,6 +13,26 @@ The series walks through SST from first principles: the reconstruction problem, 
 
 ### Recent Posts
 
+- [Claudication, and a Promise](https://vors.substack.com/p/claudication-and-a-promise) (November 20, 2026) — On the discomfort of reading unedited AI prose, and a commitment to edit every post by hand.
+
+- [Structuralism, Part 2: Fitting the Spec](https://vors.substack.com/p/structuralism-part-2-fitting-the) (October 24, 2026) — How SST meets the structuralist requirements. Companion to the MoC7 talk.
+
+- [Structuralism, Part 1: The Shape of Red](https://vors.substack.com/p/structuralism-part-1-the-shape-of) (October 5, 2026) — Experience has measurable geometric structure, and four challenges any structuralist theory must solve.
+
+- [Why the Trick Works](https://vors.substack.com/p/why-the-trick-works) (September 11, 2026) — The embedding paper: recurrent circuits reconstruct the geometry of their inputs without explicit wiring.
+
+- [ASSC 2026 Part 1](https://vors.substack.com/p/assc-2026-part-1) (July 10, 2026) — Conference report from ASSC in Santiago de Chile.
+
+- [The Math Is Finding Us](https://vors.substack.com/p/the-math-is-finding-us) (June 8, 2026) — Trained recurrent networks discover delay coordinate embedding on their own.
+
+- [One Theory to Rule Them All?](https://vors.substack.com/p/one-theory-to-rule-them-all) (June 1, 2026) — How SST unifies six major theories of consciousness.
+
+- [What Dreams Are Made Of](https://vors.substack.com/p/what-dreams-are-made-of) (May 4, 2026) — Dreaming as unconstrained trajectories through quality spaces.
+
+- [Interlude: Watching the Trick](https://vors.substack.com/p/interlude-watching-the-trick) (April 27, 2026) — Visualizing delay coordinate embedding, from a radar gun to the Lorenz attractor.
+
+- [The Chinese Room Is An Unfolding Argument](https://vors.substack.com/p/the-chinese-room-is-an-unfolding) (April 26, 2026) — Searle's internalization move fails for systems whose rules change.
+
 - [Do Or Do Not. There Is No Be.](https://vors.substack.com/p/do-or-do-not-there-is-no-be) (April 3, 2026) — Problems within Integrated Information Theory's mathematical framework.
 
 - [The Best Objection (And Why It Fails)](https://vors.substack.com/p/the-best-objection-and-why-it-fails) (March 28, 2026) — The unfolding argument against recurrence-based theories of consciousness.
